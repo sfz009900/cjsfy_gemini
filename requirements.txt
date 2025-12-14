@@ -1,0 +1,6 @@
+flask==3.0.2
+flask-cors==4.0.0
+requests==2.31.0
+pystray==0.19.5
+pillow==10.3.0
+playwright==1.49.1
